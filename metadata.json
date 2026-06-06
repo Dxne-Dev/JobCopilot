@@ -1,0 +1,6 @@
+{
+  "name": "JobCopilot",
+  "description": "SaaS MVP pour optimiser votre CV, rédiger des lettres de motivation sur-mesure et booster votre score ATS de recrutement avec l'IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
